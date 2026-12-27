@@ -1,0 +1,6 @@
+Analysis_Area,Result,Value,Interpretation
+Overall Performance,Average Final Score,82.29,Students achieve above-average performance with a mean score of 82.29 out of 100
+Strongest Success Factor,Study Hours Per Week,Correlation: 0.7097,Study time shows the strongest relationship with final scores (strong positive correlation)
+Second Strongest Factor,Practice Tests Completed,Correlation: 0.5205,Practice testing demonstrates moderate positive impact on student performance
+Top Subject Performance,Accounting,Avg Score: 84.73,Accounting students achieve highest scores with 12.21 avg study hours per week
+Top Knowledge Level,Advanced Students,Avg Score: 84.43,"Advanced students outperform others while studying less, leveraging prior knowledge efficiently"

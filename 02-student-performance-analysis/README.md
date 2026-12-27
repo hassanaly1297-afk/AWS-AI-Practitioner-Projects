@@ -40,13 +40,37 @@ The learner reported comparing the output with the uploaded data in the original
 | Accounting: mean final score | 84.73 |
 | Advanced knowledge level: mean final score | 84.43 |
 
-The original exported CSV is retained privately as the historical record. Its interpretation column includes some causal-sounding language: the correct interpretation here is association, not impact. The chart is a later visualization of the reported aggregate values, not an original PartyRock screenshot.
+The [original exported aggregate CSV](analysis-original.csv) is published unmodified as the historical record with the author's authorization. Its interpretation column includes some causal-sounding language: the correct interpretation here is association, not impact. The chart is a later visualization of the reported aggregate values, not an original PartyRock screenshot.
 
 ![Visualization of reported CSV results](figures/reported-results.png)
 
 ## Usage and reproducibility
 
-Read the summary CSV and the chart. To reproduce the analysis in PartyRock, upload a lawfully obtained original dataset, document its source and schema, ask equivalent analytical questions and verify the generated query results independently. There is no live public analysis-session URL available. No raw dataset, original SQL, or independent recalculation is included.
+Read the reported results table above and its accompanying chart. The historical [exported CSV](analysis-original.csv) contains five aggregate result rows and no student-level records. To reproduce the analysis in PartyRock, upload a lawfully obtained original dataset, document its source and schema, ask equivalent analytical questions and verify the generated query results independently. There is no live public analysis-session URL available. No raw dataset, original SQL, or independent recalculation is included.
+
+## Reproduction checklist
+
+```mermaid
+flowchart TD
+    A["Student-performance dataset (historical input)"] --> B["PartyRock Analyze Data"]
+    B --> C["Natural-language analytical questions"]
+    C --> D["Reported summary table"]
+    D --> E["Historical aggregate CSV export"]
+    E --> F["Documented aggregates and later chart"]
+```
+
+If the original dataset is recovered with permission, record its provenance, sample size, schema, missingness and duplicates before analysis. Use the following question templates as a **proposed reconstruction based on the learner's reflection**, not verbatim archived prompts:
+
+1. What is the mean final score, and how many valid observations contribute?
+2. How do study hours, practice tests, attendance and sleep relate to final scores? Report the correlation method and sample size for each pair.
+3. How do mean final scores compare across subjects and prior-knowledge levels? Include group counts.
+4. Export a summary table with the calculation methods and underlying counts.
+
+Recalculate the descriptive statistics independently against the same records before asserting reproducibility. These checks have not been performed because the raw data are unavailable.
+
+## Lessons learned
+
+Specific analytical questions and structured tables make AI-generated summaries easier to review. Human verification of calculations, definitions, sample coverage and causal language remains essential.
 
 ## Limitations and next steps
 
@@ -61,4 +85,4 @@ Read the summary CSV and the chart. To reproduce the analysis in PartyRock, uplo
 **Hassan Ali Mohammed Aboelill**  
 Teaching Assistant | Accounting & Auditing | Financial Engineering | Data Science & Financial Analytics
 
-Completed as part of the Udacity AWS AI Practitioner Challenge using AWS PartyRock. The original CSV is the learner's aggregate exported artifact; the data source and redistribution license are not confirmed. No raw records, sample course datasets, or course material are redistributed. No blanket open-source or data license is asserted.
+Completed as part of the Udacity AWS AI Practitioner Challenge using AWS PartyRock. The original CSV is the learner's aggregate exported artifact; publication is authorized by the author. The raw data source and redistribution license remain unconfirmed. No raw records, sample course datasets, or course material are redistributed. No blanket open-source or data license is asserted.
